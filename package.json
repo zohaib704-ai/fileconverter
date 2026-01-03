@@ -1,0 +1,46 @@
+{
+  "name": "fileoptimizer-pro",
+  "version": "1.0.0",
+  "description": "All-in-One File Optimization Suite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "build": "if not exist dist mkdir dist && copy *.html dist\\ >nul 2>&1 && xcopy CSS dist\\CSS\\ /E /I /H /Y >nul 2>&1 && xcopy JS dist\\JS\\ /E /I /H /Y >nul 2>&1 && copy server.js dist\\ >nul 2>&1 && copy package.json dist\\ >nul 2>&1 && echo Build completed successfully",
+    "build:full": "npm run build && echo 'Full build with optimizations would run here'",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "file-converter",
+    "image-optimizer",
+    "pdf-tools",
+    "qr-scanner",
+    "google-lens",
+    "file-compression"
+  ],
+  "author": "FileOptimizer Pro",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "multer": "^1.4.5-lts.1",
+    "compression": "^1.7.4",
+    "helmet": "^7.0.0",
+    "qrcode": "^1.5.3",
+    "jsqr": "^1.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/fileoptimizer-pro.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/fileoptimizer-pro/issues"
+  },
+  "homepage": "https://github.com/yourusername/fileoptimizer-pro#readme"
+}
